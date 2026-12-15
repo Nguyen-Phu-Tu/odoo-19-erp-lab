@@ -58,3 +58,9 @@ Nếu Lab Equipment đã cài trên database thử, thay `-i` bằng `-u`. Kiể
 - Các volume `db_data` và `odoo_data` lưu database và dữ liệu Odoo. Lệnh `docker compose down -v` có thể xóa cả hai volume.
 - Tên dự án Compose cố định là `odoo19-ca-nhan`. Trên cùng Docker Engine, các bản clone dùng chung tên dự án có thể dùng chung volume.
 - Clone repo sẽ lấy mã nguồn và cấu hình mẫu. Để phục hồi chứng từ và tệp đính kèm cũ, dùng bản sao ZIP có filestore trong Database Manager và khôi phục sang tên database mới. Giữ bản sao lưu ngoài Git.
+
+## Tài liệu thực hành
+
+- [Báo cáo, kết quả kiểm thử và cách nhập CSV](docs/LAB_REPORT.md)
+- Danh mục giả lập gồm [hai đối tác](data/contacts.csv) và [bốn sản phẩm, dịch vụ](data/products.csv).
+- [Cấu hình Odoo mẫu cho lab](config/odoo.conf.example) là tùy chọn. Compose hiện dùng cấu hình mặc định của image và biến môi trường. Nếu cần cấu hình riêng trên máy mới, sao chép mẫu thành `config/odoo.conf`, thay `admin_passwd` bằng mật khẩu quản trị database riêng, rồi thêm dòng `- ./config/odoo.conf:/etc/odoo/odoo.conf:ro` vào danh sách `services.web.volumes` trong `compose.yaml` trước khi chạy. Với mount chỉ đọc, cập nhật mật khẩu quản trị trong file trên máy.
