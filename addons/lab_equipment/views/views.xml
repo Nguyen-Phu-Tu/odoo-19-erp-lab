@@ -1,0 +1,60 @@
+<odoo>
+  <data>
+    <!-- explicit list view definition -->
+<!--
+    <record model="ir.ui.view" id="lab_equipment.list">
+      <field name="name">lab_equipment list</field>
+      <field name="model">lab_equipment.lab_equipment</field>
+      <field name="arch" type="xml">
+        <list>
+          <field name="name"/>
+          <field name="value"/>
+          <field name="value2"/>
+        </list>
+      </field>
+    </record>
+-->
+
+    <!-- actions opening views on models -->
+<!--
+    <record model="ir.actions.act_window" id="lab_equipment.action_window">
+      <field name="name">lab_equipment window</field>
+      <field name="res_model">lab_equipment.lab_equipment</field>
+      <field name="view_mode">list,form</field>
+    </record>
+-->
+
+    <!-- server action to the one above -->
+<!--
+    <record model="ir.actions.server" id="lab_equipment.action_server">
+      <field name="name">lab_equipment server</field>
+      <field name="model_id" ref="model_lab_equipment_lab_equipment"/>
+      <field name="state">code</field>
+      <field name="code">
+        action = {
+          "type": "ir.actions.act_window",
+          "view_mode": "list,form",
+          "res_model": model._name,
+        }
+      </field>
+    </record>
+-->
+
+    <!-- Top menu item -->
+<!--
+    <menuitem name="lab_equipment" id="lab_equipment.menu_root"/>
+-->
+    <!-- menu categories -->
+<!--
+    <menuitem name="Menu 1" id="lab_equipment.menu_1" parent="lab_equipment.menu_root"/>
+    <menuitem name="Menu 2" id="lab_equipment.menu_2" parent="lab_equipment.menu_root"/>
+-->
+    <!-- actions -->
+<!--
+    <menuitem name="List" id="lab_equipment.menu_1_list" parent="lab_equipment.menu_1"
+              action="lab_equipment.action_window"/>
+    <menuitem name="Server to list" id="lab_equipment" parent="lab_equipment.menu_2"
+              action="lab_equipment.action_server"/>
+-->
+  </data>
+</odoo>

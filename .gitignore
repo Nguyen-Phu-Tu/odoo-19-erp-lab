@@ -221,3 +221,30 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Odoo environment
+.env
+config/odoo.conf
+
+# Database and backups
+backups/
+*.dump
+*.sql
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Odoo runtime
+*.log
+filestore/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
